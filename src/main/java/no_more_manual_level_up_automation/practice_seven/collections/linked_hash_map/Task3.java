@@ -4,17 +4,18 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 public class Task3 {
+    private static final int MAX_HISTORY_SIZE = 10;
     private Map<Integer, String> viewHistory = new LinkedHashMap<>();
 
     public void addSearchPage(int id, String page) {
-        if (viewHistory.size() == 10 && !viewHistory.containsKey(id)) {
+        if (viewHistory.size() == MAX_HISTORY_SIZE && !viewHistory.containsKey(id)) {
             Integer firstKey = viewHistory.keySet().iterator().next();
             viewHistory.remove(firstKey);
         }
         viewHistory.put(id, page);
     }
 
-    public void printPhoneBook() {
+    public void printViewHistory() {
         viewHistory.forEach((id, page) -> System.out.println(id + " - " + page));
     }
 }
@@ -28,6 +29,6 @@ class Task3Demo {
             task3.addSearchPage(i, "Page" + i);
         }
 
-        task3.printPhoneBook();
+        task3.printViewHistory();
     }
 }

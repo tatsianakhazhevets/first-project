@@ -5,7 +5,7 @@ import java.util.List;
 
 public class Task3 {
 
-    private List<String> words
+    private final List<String> words
             = new ArrayList<>(List.of("level", "environment", "test", "", "pass"));
 
     private String getLongestWord() {

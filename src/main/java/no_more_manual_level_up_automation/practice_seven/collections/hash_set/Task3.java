@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Set;
 
 public class Task3 {
-    private List<String> words
+    private final List<String> words
             = new LinkedList<>(List.of("apple", "orange", "banana", "apple", "orange", "banana"));
 
     private Set<String> moveListToSet() {

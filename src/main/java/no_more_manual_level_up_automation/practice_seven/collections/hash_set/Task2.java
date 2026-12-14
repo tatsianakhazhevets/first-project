@@ -6,7 +6,7 @@ import java.util.Scanner;
 import java.util.Set;
 
 public class Task2 {
-    private Set<Integer> numbers
+    private final Set<Integer> numbers
             = new HashSet<>(List.of(0, 1, 2, 3, 4, 5, 6, 7, 8, 9));
 
     public boolean isContained(int num) {

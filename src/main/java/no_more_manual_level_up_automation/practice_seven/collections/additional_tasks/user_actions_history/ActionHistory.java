@@ -1,13 +1,14 @@
 package no_more_manual_level_up_automation.practice_seven.collections.additional_tasks.user_actions_history;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 public class ActionHistory {
-    private Stack<String> undoStack = new Stack<>();
-    private Stack<String> redoStack = new Stack<>();
+    private Deque<String> undoStack = new ArrayDeque<>();
+    private Deque<String> redoStack = new ArrayDeque<>();
 
     public void addAction(String action) {
-        if(action == null) return;;
+        if (action == null) return;
         undoStack.push(action);
         redoStack.clear();
     }

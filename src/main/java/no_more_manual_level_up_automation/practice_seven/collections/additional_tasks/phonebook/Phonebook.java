@@ -4,15 +4,16 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Phonebook {
-    private Map<String, Integer> phonebook = new HashMap<>();
+    private Map<String, String> phonebook = new HashMap<>();
 
-    public void addPhoneNumber(String name, int phoneNumber) {
+    public void addPhoneNumber(String name, String phoneNumber) {
         phonebook.put(name, phoneNumber);
     }
 
-    public Integer getPhoneNumberByName(String name) {
+    public String getPhoneNumberByName(String name) {
         if (!phonebook.containsKey(name)) {
-            System.out.println("The number is not exist.");
+            System.out.println("The number does not exist.");
+            return null;
         }
 
         return phonebook.get(name);
@@ -22,11 +23,11 @@ public class Phonebook {
 class PhonebookDemo {
     public static void main(String[] args) {
         Phonebook phonebook = new Phonebook();
-        phonebook.addPhoneNumber("Petya", 123456);
-        phonebook.addPhoneNumber("Kolya", 456987);
-        phonebook.addPhoneNumber("Olya", 147852);
-        phonebook.addPhoneNumber("Anna", 963258);
-        phonebook.addPhoneNumber("Kirill", 753159);
+        phonebook.addPhoneNumber("Petya", "123456");
+        phonebook.addPhoneNumber("Kolya", "456987");
+        phonebook.addPhoneNumber("Olya", "147852");
+        phonebook.addPhoneNumber("Anna", "963258");
+        phonebook.addPhoneNumber("Kirill", "753159");
         System.out.println(phonebook.getPhoneNumberByName("Anna"));
     }
 }

@@ -14,7 +14,7 @@ public class TextWords {
     public void addWords(String strings) {
 
         if (strings == null || strings.trim().isEmpty()) return;
-        String[] array = strings.trim().split("\\s+");
+        String[] array = strings.trim().toLowerCase().split("\\s+");
 
         for (String str : array) {
             words.add(str);
@@ -34,6 +34,12 @@ class TextWordsDemo {
     public static void main(String[] args) {
         TextWords tws = new TextWords();
         tws.addWords("apple banana apple orange banana");
+        System.out.println(tws.getWordsQuantity());
+        tws.printWords();
+
+        System.out.println();
+        tws.cleanWords();
+        tws.addWords("apple Apple APPLE");
         System.out.println(tws.getWordsQuantity());
         tws.printWords();
 

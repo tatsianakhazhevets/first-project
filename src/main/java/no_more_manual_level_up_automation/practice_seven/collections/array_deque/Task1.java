@@ -4,15 +4,17 @@ import java.util.ArrayDeque;
 import java.util.Queue;
 
 public class Task1 {
-    Queue<Integer> numbers = new ArrayDeque<>();
+    private Queue<Integer> numbers = new ArrayDeque<>();
 
     public void addNumber(int num) {
-        numbers.add(num);
+        numbers.offer(num);
     }
 
-    public void printArrayDeque() {
-        System.out.println("ArrayDeque Task1 -> add and print elements in ArrayDeque");
-        numbers.forEach(System.out::println);
+    public void processArrayDeque() {
+        System.out.println("ArrayDeque Task1 -> Add and retrieve elements using FIFO in ArrayDeque");
+        while (!numbers.isEmpty()) {
+            System.out.println(numbers.poll());
+        }
     }
 }
 
@@ -24,6 +26,6 @@ class Task1Demo {
         task1.addNumber(7);
         task1.addNumber(8);
         task1.addNumber(9);
-        task1.printArrayDeque();
+        task1.processArrayDeque();
     }
 }

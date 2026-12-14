@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.ListIterator;
 
 public class Task5 {
-    private List<Integer> numbers
+    private final List<Integer> numbers
             = new LinkedList<>(List.of(1, 2, 3, 4, 5, 6, 7, 8, 9));
 
     public void printListForwardAndBackward() {

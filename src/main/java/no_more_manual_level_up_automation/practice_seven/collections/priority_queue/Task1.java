@@ -4,7 +4,7 @@ import java.util.PriorityQueue;
 import java.util.Queue;
 
 public class Task1 {
-    Queue<Integer> numbers = new PriorityQueue<>();
+    private Queue<Integer> numbers = new PriorityQueue<>();
 
     public void addNumber(int num) {
         numbers.offer(num);
@@ -22,11 +22,11 @@ public class Task1 {
 class Task1Demo {
     public static void main(String[] args) {
         Task1 task1 = new Task1();
-        task1.addNumber(1);
-        task1.addNumber(2);
-        task1.addNumber(3);
-        task1.addNumber(4);
         task1.addNumber(5);
+        task1.addNumber(12);
+        task1.addNumber(99);
+        task1.addNumber(-5);
+        task1.addNumber(0);
         task1.printAndDeleteNumber();
     }
 }

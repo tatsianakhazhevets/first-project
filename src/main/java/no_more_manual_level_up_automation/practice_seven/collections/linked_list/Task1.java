@@ -4,7 +4,7 @@ import java.util.LinkedList;
 import java.util.List;
 
 public class Task1 {
-    private List<String> words
+    private final List<String> words
             = new LinkedList<>(List.of("list", "array", "set", "queue", "map"));
 
     public void printList() {

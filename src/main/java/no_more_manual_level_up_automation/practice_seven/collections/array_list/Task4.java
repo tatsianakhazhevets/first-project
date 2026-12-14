@@ -5,7 +5,7 @@ import java.util.List;
 
 public class Task4 {
 
-    private List<Integer> numbers = new ArrayList<>(List.of(4, 8, 2, 6, 5));
+    private final List<Integer> numbers = new ArrayList<>(List.of(4, 8, 2, 6, 5));
 
     private int sum() {
         int sum = 0;

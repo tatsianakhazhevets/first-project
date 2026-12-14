@@ -3,7 +3,7 @@ package no_more_manual_level_up_automation.practice_seven.collections.array_dequ
 import java.util.ArrayDeque;
 
 public class Task2 {
-    ArrayDeque<Integer> numbers = new ArrayDeque<>();
+    private ArrayDeque<Integer> numbers = new ArrayDeque<>();
 
     public void addElement(int num) {
         numbers.push(num);

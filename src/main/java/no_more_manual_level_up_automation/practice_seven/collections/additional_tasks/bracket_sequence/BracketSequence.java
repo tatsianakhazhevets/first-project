@@ -1,6 +1,7 @@
 package no_more_manual_level_up_automation.practice_seven.collections.additional_tasks.bracket_sequence;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 public class BracketSequence {
 
@@ -8,7 +9,7 @@ public class BracketSequence {
 
         if(bracketSequence == null) return false;
 
-        Stack<Character> bracketStorage = new Stack<>();
+        Deque<Character> bracketStorage = new ArrayDeque<>();
 
         for (char bracket : bracketSequence.toCharArray()) {
             if(bracket == '(' || bracket == '{' ||  bracket == '[') {
@@ -43,23 +44,31 @@ class BracketSequenceDemo {
         System.out.println(bracketSequence.isCorrectSequence(bs1));
 
         System.out.println();
-        String bs2 = ")({}[]";
+        String bs2 = "{[()]}";
         System.out.println(bracketSequence.isCorrectSequence(bs2));
 
         System.out.println();
-        String bs3 = "{}][";
+        String bs3 = ")({}[]";
         System.out.println(bracketSequence.isCorrectSequence(bs3));
 
         System.out.println();
-        String bs4 = "wer";
+        String bs4 = "{}][";
         System.out.println(bracketSequence.isCorrectSequence(bs4));
 
         System.out.println();
-        String bs5 = "(";
+        String bs5 = "([)]";
         System.out.println(bracketSequence.isCorrectSequence(bs5));
 
         System.out.println();
-        String bs6 = null;
+        String bs6 = "wer";
         System.out.println(bracketSequence.isCorrectSequence(bs6));
+
+        System.out.println();
+        String bs7 = "(";
+        System.out.println(bracketSequence.isCorrectSequence(bs7));
+
+        System.out.println();
+        String bs8 = null;
+        System.out.println(bracketSequence.isCorrectSequence(bs8));
     }
 }

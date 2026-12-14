@@ -6,7 +6,7 @@ import java.util.List;
 
 public class Task1 {
 
-    private List<Integer> numbers = new ArrayList<>(Arrays.asList(1, 5, 7, 20, 89));
+    private final List<Integer> numbers = new ArrayList<>(Arrays.asList(1, 5, 7, 20, 89));
 
     public void addNumber(int number) {
         numbers.add(number);

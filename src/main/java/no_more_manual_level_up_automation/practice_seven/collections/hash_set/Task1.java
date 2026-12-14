@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.Set;
 
 public class Task1 {
-    private Set<Integer> numbers = new HashSet<>(List.of(1, 3, 5, 7, 9));
+    private final Set<Integer> numbers = new HashSet<>(List.of(1, 3, 5, 7, 9));
 
     public void printHashSet() {
         System.out.println("HashSet Task 1 -> Print all numbers in the HashSet:");

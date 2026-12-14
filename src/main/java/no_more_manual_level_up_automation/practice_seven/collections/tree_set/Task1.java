@@ -5,7 +5,7 @@ import java.util.Set;
 import java.util.TreeSet;
 
 public class Task1 {
-    private Set<Integer> numbers = new TreeSet<>(List.of(5, -44, 0, 896, -1));
+    private final Set<Integer> numbers = new TreeSet<>(List.of(5, -44, 0, 896, -1));
 
     public void printTreeSet() {
         System.out.println("TreeSet Task 1 -> Print all numbers in the TreeSet:");

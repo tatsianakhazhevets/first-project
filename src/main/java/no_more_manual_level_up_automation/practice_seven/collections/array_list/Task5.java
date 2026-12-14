@@ -6,7 +6,7 @@ import java.util.List;
 
 public class Task5 {
 
-    private List<Integer> numbers = new ArrayList<>(List.of(-4, 88, 1000, -78, 0));
+    private final List<Integer> numbers = new ArrayList<>(List.of(-4, 88, 1000, -78, 0));
 
     private int getMaxNumber() {
         return Collections.max(numbers);

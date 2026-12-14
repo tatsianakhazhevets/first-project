@@ -4,7 +4,7 @@ import java.util.Map;
 import java.util.TreeMap;
 
 public class Task2 {
-    private TreeMap<String, Integer> students = new TreeMap<>(Map.of("Denis", 5, "Tania", 10,
+    private final TreeMap<String, Integer> students = new TreeMap<>(Map.of("Denis", 5, "Tania", 10,
             "Nina", 9, "Mikhael", 9, "Artiom", 6));
 
     public void findMinAndMaxKeys() {
