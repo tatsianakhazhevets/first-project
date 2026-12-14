@@ -5,6 +5,7 @@ import java.util.LinkedList;
 import java.util.List;
 
 public class Task3 {
+
     private final Deque<String> strings
             = new LinkedList<>(List.of("list", "array", "set", "queue", "map"));
 

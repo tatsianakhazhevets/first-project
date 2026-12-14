@@ -4,6 +4,7 @@ import java.util.ArrayDeque;
 import java.util.Queue;
 
 public class TaskManagement {
+
     private Queue<String> tasks = new ArrayDeque<>();
 
     public void addTask(String task) {

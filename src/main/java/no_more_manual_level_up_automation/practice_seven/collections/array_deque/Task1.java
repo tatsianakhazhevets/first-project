@@ -4,6 +4,7 @@ import java.util.ArrayDeque;
 import java.util.Queue;
 
 public class Task1 {
+
     private Queue<Integer> numbers = new ArrayDeque<>();
 
     public void addNumber(int num) {
@@ -11,7 +12,7 @@ public class Task1 {
     }
 
     public void processArrayDeque() {
-        System.out.println("ArrayDeque Task1 -> Add and retrieve elements using FIFO in ArrayDeque");
+        System.out.println("ArrayDeque Task1 -> Add and retrieve elements using FIFO in the ArrayDeque");
         while (!numbers.isEmpty()) {
             System.out.println(numbers.poll());
         }

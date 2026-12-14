@@ -4,6 +4,7 @@ import java.util.Map;
 import java.util.TreeMap;
 
 public class Task1 {
+
     private Map<String, Integer> students = new TreeMap<>();
 
     public void addStudentWithGrade(String name, int grade) {
@@ -11,7 +12,7 @@ public class Task1 {
     }
 
     public void printStudents() {
-        System.out.println("TreeMap Task 1 -> Print sorted data in TreeMap:");
+        System.out.println("TreeMap Task 1 -> Print sorted data in the TreeMap:");
         students.forEach((name, grade) ->
                 System.out.println(name + " - " + grade));
     }

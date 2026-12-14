@@ -4,6 +4,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 public class PagesView {
+
     private Set<String> pages = new HashSet<>();
     private int totalViews = 0;
 

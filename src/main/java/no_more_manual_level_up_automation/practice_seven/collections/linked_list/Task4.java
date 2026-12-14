@@ -4,6 +4,7 @@ import java.util.LinkedList;
 import java.util.List;
 
 public class Task4 {
+
     private final List<Integer> numbers = new LinkedList<>(List.of(1, 4, 5, 10, 8));
 
     private int sumNumbers() {

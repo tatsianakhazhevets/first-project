@@ -4,11 +4,12 @@ import java.util.Map;
 import java.util.TreeMap;
 
 public class Task3 {
+
     private final TreeMap<Integer, String> employees = new TreeMap<>(Map.of(113, "Oleg", 321, "Olga",
             159, "Kirill", 654, "Tania", 789, "Katia"));
 
     public void findNearestHigherId(int id) {
-        System.out.println("TreeMap Task 3 -> Print nearest higher key in TreeMap:");
+        System.out.println("TreeMap Task 3 -> Print nearest higher key in the TreeMap:");
         Integer nextId = employees.higherKey(id);
 
         if (nextId != null) {
@@ -19,7 +20,7 @@ public class Task3 {
     }
 
     public void findNearestLowerId(int id) {
-        System.out.println("TreeMap Task 3 -> Print nearest lower key in TreeMap:");
+        System.out.println("TreeMap Task 3 -> Print nearest lower key in the TreeMap:");
         Integer nextId = employees.lowerKey(id);
 
         if (nextId != null) {

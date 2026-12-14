@@ -4,6 +4,7 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 public class Task1 {
+
     private Map<String, Integer> users = new LinkedHashMap<>();
 
     public void addUser(String name, int age) {

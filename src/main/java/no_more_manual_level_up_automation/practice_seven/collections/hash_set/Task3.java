@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Set;
 
 public class Task3 {
+
     private final List<String> words
             = new LinkedList<>(List.of("apple", "orange", "banana", "apple", "orange", "banana"));
 
@@ -14,7 +15,7 @@ public class Task3 {
     }
 
     public void printResult() {
-        System.out.println("HashSet Task 3 -> Transform List to Set:");
+        System.out.println("HashSet Task 3 -> Transform a List to a Set:");
         moveListToSet().forEach(System.out::println);
     }
 }

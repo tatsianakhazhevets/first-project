@@ -4,11 +4,12 @@ import java.util.LinkedList;
 import java.util.List;
 
 public class Task1 {
+
     private final List<String> words
             = new LinkedList<>(List.of("list", "array", "set", "queue", "map"));
 
     public void printList() {
-        System.out.println("LinkedList Task 1 -> Print all strings in the list:");
+        System.out.println("LinkedList Task 1 -> Print all strings in the List:");
         words.forEach(System.out::println);
     }
 }

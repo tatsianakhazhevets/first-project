@@ -5,11 +5,12 @@ import java.util.List;
 import java.util.ListIterator;
 
 public class Task5 {
+
     private final List<Integer> numbers
             = new LinkedList<>(List.of(1, 2, 3, 4, 5, 6, 7, 8, 9));
 
     public void printListForwardAndBackward() {
-        System.out.println("LinkedList Task 5 -> Print list using ListIterator:");
+        System.out.println("LinkedList Task 5 -> Print list using the ListIterator:");
 
         ListIterator<Integer> iterator = numbers.listIterator();
 

@@ -4,6 +4,7 @@ import java.util.LinkedHashSet;
 import java.util.Set;
 
 public class Task2 {
+
     private Set<Integer> numbers = new LinkedHashSet<>();
 
     public void addNumber(int num) {
@@ -11,7 +12,7 @@ public class Task2 {
     }
 
     public void printLinkedHashSet() {
-        System.out.println("LinkedHashSet Task 2 -> Implement method add() for LinkedHashSet:");
+        System.out.println("LinkedHashSet Task 2 -> Implement method add() for the LinkedHashSet:");
         numbers.forEach(System.out::println);
     }
 }

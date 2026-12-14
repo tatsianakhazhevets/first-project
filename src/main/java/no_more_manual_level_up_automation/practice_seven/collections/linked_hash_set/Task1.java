@@ -12,7 +12,7 @@ public class Task1 {
     }
 
     public void printLinkedHashSet() {
-        System.out.println("LinkedHashSet Task 1 -> Print all elements in LinkedHashSet:");
+        System.out.println("LinkedHashSet Task 1 -> Print all elements in the LinkedHashSet:");
         words.forEach(System.out::println);
     }
 }

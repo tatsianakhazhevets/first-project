@@ -5,6 +5,7 @@ import java.util.Set;
 import java.util.TreeSet;
 
 public class Task1 {
+
     private final Set<Integer> numbers = new TreeSet<>(List.of(5, -44, 0, 896, -1));
 
     public void printTreeSet() {

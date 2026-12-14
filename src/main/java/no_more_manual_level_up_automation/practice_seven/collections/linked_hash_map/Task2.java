@@ -4,6 +4,7 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 public class Task2 {
+
     private Map<String, String> phoneBook = new LinkedHashMap<>();
 
     public void addContact(String name, String phone) {
@@ -11,7 +12,7 @@ public class Task2 {
     }
 
     public void getContact(String contact) {
-        System.out.println("LinkedHashMap Task 2 -> Check if key is contained LinkedHashMap and return its value:");
+        System.out.println("LinkedHashMap Task 2 -> Check whether the key is contained in the LinkedHashMap and return its value:");
         if (phoneBook.containsKey(contact)) {
             System.out.println(phoneBook.get(contact));
         } else {

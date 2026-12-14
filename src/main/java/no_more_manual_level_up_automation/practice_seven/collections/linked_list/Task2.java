@@ -4,6 +4,7 @@ import java.util.LinkedList;
 import java.util.Queue;
 
 public class Task2 {
+
     private Queue<String> tasks = new LinkedList<>();
 
     public void addTask(String task) {

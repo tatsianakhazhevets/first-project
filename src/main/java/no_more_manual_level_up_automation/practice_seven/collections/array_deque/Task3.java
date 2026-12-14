@@ -3,6 +3,7 @@ package no_more_manual_level_up_automation.practice_seven.collections.array_dequ
 import java.util.ArrayDeque;
 
 public class Task3 {
+
     private ArrayDeque<Integer> numbers = new ArrayDeque<>();
 
     public void addFirstNumber(int num) {
@@ -14,7 +15,7 @@ public class Task3 {
     }
 
     public void processAndPrintArrayDequeAsQueue() {
-        System.out.println("ArrayDeque Task3 -> add and print elements like Queue and using ArrayDeque");
+        System.out.println("ArrayDeque Task3 -> add and print elements like in the Queue and using the ArrayDeque");
 
         while (!numbers.isEmpty()) {
             System.out.println(numbers.removeFirst());

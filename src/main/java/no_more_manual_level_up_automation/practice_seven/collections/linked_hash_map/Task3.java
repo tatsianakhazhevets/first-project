@@ -4,6 +4,7 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 public class Task3 {
+
     private static final int MAX_HISTORY_SIZE = 10;
     private Map<Integer, String> viewHistory = new LinkedHashMap<>();
 
@@ -23,7 +24,7 @@ public class Task3 {
 class Task3Demo {
     public static void main(String[] args) {
         Task3 task3 = new Task3();
-        System.out.println("LinkedHashMap Task 3 -> Print pairs in LinkedHashMap with max 10 pairs:");
+        System.out.println("LinkedHashMap Task 3 -> Print pairs in the LinkedHashMap with max 10 pairs:");
 
         for (int i = 1; i <= 11; i++) {
             task3.addSearchPage(i, "Page" + i);

@@ -4,6 +4,7 @@ import java.util.Set;
 import java.util.TreeSet;
 
 public class Task2 {
+
     private Set<Integer> numbers = new TreeSet<>();
 
     public void addInteger(int num) {

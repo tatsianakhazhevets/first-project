@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Task2 {
+
     private final Map<String, Integer> map = new HashMap<>(Map.of("Kolya", 18, "Petya",
             17, "Olya", 19, "Katya", 16, "Sergei", 20));
 

@@ -4,6 +4,7 @@ import java.util.ArrayDeque;
 import java.util.Deque;
 
 public class ActionHistory {
+
     private Deque<String> undoStack = new ArrayDeque<>();
     private Deque<String> redoStack = new ArrayDeque<>();
 

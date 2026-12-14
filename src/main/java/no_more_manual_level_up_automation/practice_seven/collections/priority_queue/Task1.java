@@ -4,6 +4,7 @@ import java.util.PriorityQueue;
 import java.util.Queue;
 
 public class Task1 {
+
     private Queue<Integer> numbers = new PriorityQueue<>();
 
     public void addNumber(int num) {
@@ -11,7 +12,7 @@ public class Task1 {
     }
 
     public void printAndDeleteNumber() {
-        System.out.println("PriorityQueue Task 1 -> Print elements in PriorityQueue with poll()");
+        System.out.println("PriorityQueue Task 1 -> Print elements in the PriorityQueue with poll()");
 
         while (!numbers.isEmpty()) {
             System.out.println(numbers.poll());

@@ -6,6 +6,7 @@ import java.util.Scanner;
 import java.util.Set;
 
 public class Task4 {
+
     private final Set<String> names
             = new HashSet<>(List.of("Anna", "Tania", "Olga", "Petya", "Kolya"));
 

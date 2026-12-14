@@ -4,6 +4,7 @@ import java.util.List;
 import java.util.TreeSet;
 
 public class Task3 {
+
     private final TreeSet<Integer> numbers
             = new TreeSet<>(List.of(5, -44, 0, 896, -1, -100, 45687, 45, 8));
 

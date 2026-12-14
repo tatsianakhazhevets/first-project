@@ -3,6 +3,7 @@ package no_more_manual_level_up_automation.practice_seven.collections.array_dequ
 import java.util.ArrayDeque;
 
 public class Task2 {
+
     private ArrayDeque<Integer> numbers = new ArrayDeque<>();
 
     public void addElement(int num) {
@@ -10,7 +11,7 @@ public class Task2 {
     }
 
     public void processAndPrintArrayDequeAsStack() {
-        System.out.println("ArrayDeque Task2 -> add and print elements like Stack and using ArrayDeque");
+        System.out.println("ArrayDeque Task2 -> add and print elements like in the Stack and using the ArrayDeque");
         while (!numbers.isEmpty()) {
             System.out.println(numbers.pop());
         }

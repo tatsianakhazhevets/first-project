@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Task1 {
+
     private Map<String, Integer> map = new HashMap<>();
 
     public void addNameAndAge(String name, int age) {
